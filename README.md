@@ -1,2 +1,1 @@
-# supply_chain_radar
-tableau de bord de gestion logistique des stock intelligents
+# Supply Chain Radar — Hackathon J.U.I.N 2026
